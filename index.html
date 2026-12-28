@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CrispBite Menu</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h2>🍔 CrispBite</h2>
+      </div>
+
+      <nav>
+        <a href="#">Home</a>
+        <a href="javascript:void(0)">Menu</a>
+        <a href="javascript:void(0)">About us</a>
+        <a href="javascript:void(0)">Contact</a>
+      </nav>
+
+      <div class="icons">
+        <a href="#">🔍</a>
+        <a href="#">🛒</a>
+        <button>Sign up</button>
+      </div>
+    </header>
+
+    <section class="banner">
+      <p>Home / Menu</p>
+      <h4>OUR MENU</h4>
+      <h1>Explore our menu</h1>
+      <p>Discover delicious food made with fresh ingredients.</p>
+    </section>
+
+    <main id="menu">
+      <aside class="sidebar">
+        <form>
+          <h2>Filters</h2>
+          <button type="reset">Clear Filters</button>
+
+          <hr />
+
+          <h3>Category</h3>
+
+          <label> <input type="checkbox" /> Burger </label>
+
+          <label> <input type="checkbox" /> Pizza </label>
+
+          <label> <input type="checkbox" /> Sandwich </label>
+
+          <label> <input type="checkbox" /> Sides </label>
+
+          <label> <input type="checkbox" /> Drinks </label>
+
+          <label> <input type="checkbox" /> Desserts </label>
+
+          <hr />
+
+          <h3>Price Range</h3>
+
+          <input type="range" min="0" max="500" />
+
+          <p>₹0 - ₹500</p>
+
+          <hr />
+
+          <h3>Customer Rating</h3>
+
+          <label> <input type="radio" name="rating" /> ⭐⭐⭐⭐⭐ </label>
+
+          <label> <input type="radio" name="rating" /> ⭐⭐⭐⭐ & up </label>
+
+          <label> <input type="radio" name="rating" /> ⭐⭐⭐ & up </label>
+
+          <hr />
+
+          <h3>Dietary Options</h3>
+
+          <label> <input type="checkbox" /> Vegetarian </label>
+
+          <label> <input type="checkbox" /> Vegan </label>
+
+          <label> <input type="checkbox" /> Gluten Free </label>
+
+          <label> <input type="checkbox" /> Spicy </label>
+        </form>
+      </aside>
+
+      <section class="products">
+        <div class="sort">
+          <p>Showing 8 products</p>
+
+          <div>
+            <label for="sort">Sort by:</label>
+
+            <select id="sort">
+              <option>Popularity</option>
+              <option>Price Low to High</option>
+              <option>Price High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid">
+          <div class="card">
+            <img src="./images/b1.jpg.png" alt="Burger" />
+
+            <div class="card-content">
+              <span>Bestseller</span>
+              <h3>Cheese Burger</h3>
+              <p>Delicious burger with cheese and fresh vegetables.</p>
+              <p class="rating">⭐ 4.8</p>
+
+              <div class="price">
+                <h3>₹249</h3>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/pizza-1.jpg" alt="Pizza" />
+
+            <div class="card-content">
+              <span>Popular</span>
+              <h3>Margherita Pizza</h3>
+              <p>Fresh pizza with cheese and tomato sauce.</p>
+              <p class="rating">⭐ 4.7</p>
+
+              <div class="price">
+                <h3>₹329</h3>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/b2.jpg.png" alt="Crispy Burger" />
+
+            <div class="card-content">
+              <span>Special</span>
+              <h3>Crispy Burger</h3>
+              <p>Crispy burger with creamy sauce and lettuce.</p>
+              <p class="rating">⭐ 4.6</p>
+
+              <div class="price">
+                <h3>₹219</h3>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/sandwich.jpeg" alt="Sandwich" />
+
+            <div class="card-content">
+              <span>Fresh</span>
+              <h3>Grilled Sandwich</h3>
+              <p>Grilled sandwich with vegetables and cheese.</p>
+              <p class="rating">⭐ 4.5</p>
+
+              <div class="price">
+                <h3>₹179</h3>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/f5.png" alt="French Fries" />
+
+            <div class="card-content">
+              <span>Snack</span>
+              <h3>French Fries</h3>
+              <p>Golden crispy fries with special seasoning.</p>
+              <p class="rating">⭐ 4.6</p>
+
+              <div class="price">
+                <h3>₹129</h3>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/fruite-drink.jpeg" alt="Fruit Drink" />
+
+            <div class="card-content">
+              <span>Refreshing</span>
+              <h3>Fruit Drink</h3>
+              <p>Fresh fruit drink with mint and ice.</p>
+              <p class="rating">⭐ 4.4</p>
+
+              <div class="price">
+                <h3>₹149</h3>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/cacke.jpeg" alt="Chocolate Cake" />
+
+            <div class="card-content">
+              <span>Sweet</span>
+              <h3>Chocolate Cake</h3>
+              <p>Delicious chocolate cake with creamy frosting.</p>
+              <p class="rating">⭐ 4.9</p>
+
+              <div class="price">
+                <h3>₹199</h3>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <img src="./images/vage-pizza.jpeg" alt="Veg Pizza" />
+
+            <div class="card-content">
+              <span>Special</span>
+              <h3>Veg Pizza</h3>
+              <p>Cheesy pizza with fresh vegetables.</p>
+              <p class="rating">⭐ 4.7</p>
+
+              <div class="price">
+                <h3>₹349</h3>
+                <button>+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div id="about">
+          <h2>🍔 CrispBite</h2>
+          <p>Fresh food and delicious taste.</p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <a href="javascript:void(0)">Home</a>
+          <a href="javascript:void(0)">Menu</a>
+          <a href="javascript:void(0)">About us</a>
+        </div>
+
+        <div>
+          <h3>Information</h3>
+          <a href="javascript:void(0)">Privacy Policy</a>
+          <a href="javascript:void(0)">Terms</a>
+          <a href="javascript:void(0)">FAQs</a>
+        </div>
+
+        <div id="contact">
+          <h3>Contact</h3>
+          <p>NAVSARI, Gujarat</p>
+          <p>hello@crispbite.com</p>
+          <p>+91 8401952635</p>
+        </div>
+      </div>
+
+      <hr />
+
+      <p class="copyright">© 2026 CrispBite. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
