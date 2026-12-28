@@ -18,3 +18,7 @@ Responsive Menu & Product Listing Page
 ## Screenshots
 
 ![Crispbite-web Screenshot](screenshorts/home.png)
+
+## Explanation Video
+
+[CrispBite Menu Walkthrough]()
