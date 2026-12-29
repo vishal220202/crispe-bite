@@ -21,4 +21,4 @@ Responsive Menu & Product Listing Page
 
 ## Explanation Video
 
-[CrispBite Menu Walkthrough]()
+[Project Walkthrough Video](https://drive.google.com/file/d/1iDF09whI_jcoQghs0LsA89Rj_PRMWJYQ/view?usp=sharing)
